@@ -1,3 +1,5 @@
+print("hello")
+
 local function createPart(props)
 	local part = Instance.new("Part")
 	part.Anchored = true
